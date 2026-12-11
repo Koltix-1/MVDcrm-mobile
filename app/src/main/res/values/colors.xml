@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="bg_main">#0B1020</color>
+    <color name="bg_card">#141C33</color>
+    <color name="stroke_subtle">#273459</color>
+
+    <color name="text_primary">#F4F7FF</color>
+    <color name="text_secondary">#9AA6C4</color>
+
+    <color name="accent_primary">#2574FF</color>
+    <color name="status_ok">#0EAD69</color>
+    <color name="status_warn">#EAB308</color>
+    <color name="status_danger">#E5484D</color>
+    <color name="status_emerald">#10B981</color>
+    <color name="status_yellow">#F59E0B</color>
+    <color name="status_red">#EF4444</color>
+
+    <color name="status_bar_color">#F627E7B7</color>
+</resources>

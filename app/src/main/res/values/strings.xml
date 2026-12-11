@@ -1,0 +1,149 @@
+<resources>
+    <string name="app_name">MVDcrm 2</string>
+
+    <!-- Навигация и кнопки -->
+    <string name="btn_login">Войти</string>
+    <string name="btn_skip_login">Пропустить вход</string>
+    <string name="btn_search">Найти</string>
+    <string name="btn_back">Назад</string>
+    <string name="btn_close">Закрыть</string>
+
+    <!-- Главный экран и поиск -->
+    <string name="title_monitoring">Мониторинг отчётов</string>
+    <string name="title_check_status">Проверить свой статус</string>
+    <string name="hint_search_query">Введите ник, отдел или № отчёта</string>
+    <string name="title_verified_today">Проверено сегодня</string>
+    <string name="title_added_today">Добавлено сегодня</string>
+    <string name="title_online_checkers">Проверяющие онлайн</string>
+    <string name="btn_clear_search">Сбросить</string>
+    <string name="title_search_results">Результаты поиска</string>
+    <string name="msg_search_empty">Ничего не найдено</string>
+    <string name="msg_loading">Загрузка данных...</string>
+    <string name="msg_network_error">Не удалось подключиться к серверу. Проверьте адрес и сеть.</string>
+    <string name="no_online_checkers">Нет данных об активных проверяющих</string>
+
+    <!-- Экран информации об авторе -->
+    <string name="title_about_screen">Информация</string>»
+    <string name="about_project_info">Индивидуальный проект на тему "CRM-система для контроля и проверки игровых отчётов Role-Play проектa" по дисциплине «МДК.01.03. Разработка мобильных приложений». Проект подготовил студент Конашков Илья Александрович группы 402ИС-23. Руководитель проекта Кусков Фёдор Витальевич.</string>
+    <string name="desc_author_avatar">Аватар автора проекта</string>
+    <string name="desc_info_button">Информация о проекте и авторе</string>
+
+    <string name="title_login">Вход в систему</string>
+    <string name="hint_username">Логин</string>
+    <string name="hint_access_key">Ключ доступа</string>
+    <string name="btn_authorize">Авторизоваться</string>
+    <string name="msg_fill_login_fields">Введите логин и ключ</string>
+    <string name="msg_login_loading">Выполняется вход...</string>
+    <string name="msg_login_invalid">Неверный логин или ключ</string>
+    <string name="msg_login_success">Вход выполнен: %1$s</string>
+
+    <string name="nav_home">Главная</string>
+    <string name="nav_archive_search">Архив</string>
+    <string name="nav_sections">Разделы</string>
+    <string name="nav_manual_add">Добавить</string>
+    <string name="nav_info">Инфо</string>
+
+    <string name="dash_queue_label">В очереди</string>
+    <string name="dash_checked_label">Проверено вами</string>
+    <string name="dash_dept_label">Подразделение</string>
+    <string name="dash_sync_label">Синхронизация</string>
+    <string name="dash_alerts_title">Внимание! Требуют проверки</string>
+    <string name="dash_no_alerts">Критичных просрочек нет</string>
+    <string name="dash_no_sections">Нет доступных разделов</string>
+    <string name="btn_logout">Выйти</string>
+    <string name="msg_session_expired">Сессия истекла, войдите снова</string>
+    <string name="msg_section_locked">Раздел занят другим проверяющим</string>
+    <string name="msg_archive_soon">Поиск по архиву будет подключён на следующем шаге</string>
+    <string name="msg_manual_add_soon">Ручное добавление будет подключено на следующем шаге</string>
+
+    <string name="title_report_check">Проверка: %1$s</string>
+    <string name="btn_exit_section">Выйти из раздела</string>
+    <string name="btn_offtop">Это оффтоп</string>
+    <string name="label_rp_nick">Никнейм игрока *</string>
+    <string name="hint_rp_nick">Например: Ivan_Ivanov</string>
+    <string name="msg_no_rp_nick">Парсер не нашёл ник. Заполните вручную.</string>
+    <string name="label_verdict_status">Статус</string>
+    <string name="status_denied">ОТКАЗАНО</string>
+    <string name="label_verdict_reason">Комментарий / Причина</string>
+    <string name="hint_reason_approved">Укажите на какое звание или сколько выговоров снято...</string>
+    <string name="hint_reason_review">Укажите причину, почему отчёт заморожен...</string>
+    <string name="hint_reason_denied">Укажите конкретную причину отказа...</string>
+    <string name="btn_save_and_next">Сохранить и далее</string>
+    <string name="msg_all_reports_done">Рапорты в этом разделе проверены</string>
+    <string name="msg_verdict_saved">Вердикт сохранён</string>
+    <string name="msg_offtop_marked">Отмечено как оффтоп</string>
+    <string name="msg_enter_rp_nick">Укажите никнейм игрока</string>
+    <string name="msg_saving_verdict">Сохранение...</string>
+
+    <string name="hint_archive_query">Поиск по нику, № отчёта, разделу...</string>
+    <string name="chk_mine_only">Только мои</string>
+    <string name="archive_all_sections">Все разделы</string>
+    <string name="label_post_number">Номер отчёта *</string>
+    <string name="hint_post_number">Например: 142</string>
+    <string name="label_section">Раздел *</string>
+    <string name="label_decree">Приказ</string>
+    <string name="decree_none">- Без приказа -</string>
+    <string name="btn_save_manual_verdict">Добавить вердикт</string>
+    <string name="msg_manual_verdict_added">Вердикт добавлен в архив</string>
+    <string name="msg_fill_manual_fields">Заполните номер отчёта, раздел и никнейм</string>
+
+    <string name="about_header_title">Информация</string>
+    <string name="about_dev_title">О разработке</string>
+    <string name="about_dev_body">Сервис разработан для автоматизации процессов МВД на серверах Radmir CRMP игроком Ilya_Kolt (01 сервер). Позволяет быстро отслеживать очереди отчётов, контролировать сроки проверки, выносить вердикты и работать с архивом проверок в едином интерфейсе.</string>
+    <string name="btn_feedback">Обратная связь</string>
+    <string name="btn_privacy_policy">Политика конфиденциальности</string>
+    <string name="about_copyright">© 2026 Разработано для автоматизации процессов МВД Radmir CRMP игроком Ilya_Kolt 01 сервер.</string>
+    <string name="about_version_format">Версия: %1$s</string>
+
+    <string name="feedback_dialog_title">Выберите платформу для связи</string>
+    <string name="feedback_dialog_subtitle">Выберите удобный для вас сервис, чтобы отправить отзыв или сообщить об ошибке.</string>
+    <string name="feedback_google_forms">Google Формы</string>
+    <string name="feedback_yandex_forms">Яндекс Формы</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_understood">Понятно</string>
+
+
+    <string name="privacy_policy_title">Политика конфиденциальности</string>
+    <string name="privacy_policy_body">Настоящий сервис является частной разработкой и предназначен для автоматизации работы руководства МВД на серверах проекта Radmir CRMP.\n\n1. Сбор данных\nВсе данные, отображаемые на данном сайте, берутся из открытых источников, а именно с официального форума проекта forum.radmir.games. Сервис не собирает, не хранит и не обрабатывает персональные данные, защищенные законодательством, вне контекста публичной игровой информации.\n\n2. Цель использования\nСбор данных осуществляется исключительно для упрощения процесса проверки отчетов сотрудниками МВД, повышения прозрачности отчетности и автоматизации создания официальных приказов.\n\n3. Технические данные и Cookie\nДля обеспечения корректной работы сайта и авторизации пользователей система может использовать файлы cookie и собирать обезличенные технические данные (логи доступа, IP-адреса) в течение срока, необходимого для корректной работы сервиса и авторизации пользователей. Эти данные используются исключительно для технического функционирования сервиса и не передаются третьим лицам.\n\n4. Безопасность\nАдминистратор системы не несет ответственности за содержание сообщений на форуме Radmir. Данный портал является вспомогательным инструментом и не является официальной частью проекта Radmir CRMP. Сервис предоставляется пользователям по принципу «как есть» и не гарантирует точность, актуальность или полноту данных, полученных из внешних источников.\n\n5. Право на изменение\nАдминистрация оставляет за собой право вносить изменения в настоящую Политику конфиденциальности без предварительного уведомления. Актуальная версия Политики размещается на странице сайта.</string>
+
+    <string name="version_history_title">История обновлений</string>
+
+    <string name="subtitle_login_leadership">Для руководства</string>
+    <string name="label_login_username">Игровой никнейм</string>
+    <string name="hint_login_username">Ivan_Ivanov</string>
+    <string name="label_login_key">Ключ доступа</string>
+    <string name="hint_login_key">••••••••••••</string>
+    <string name="action_forgot_key">Забыли ключ?</string>
+    <string name="msg_forgot_key_hint">Ключ генерируется разработчиком системы. Обратитесь к Ilya_Kolt.</string>
+    <string name="btn_guest_mode">Гостевой</string>
+    <string name="msg_token_security_warning">Никому не передавайте свой токен доступа. Все действия внутри панели логируются и привязываются к вашему игровому аккаунту.</string>
+
+    <string name="msg_login_redirecting">Вход выполнен. Переход в панель...</string>
+
+    <string name="search_mode_nick">По нику</string>
+    <string name="search_mode_report">По отчёту</string>
+    <string name="search_desc_nick">Введите игровой никнейм так же, как на форуме.</string>
+    <string name="search_desc_report">Укажите отдел и/или номер отчёта.</string>
+    <string name="hint_search_nick">Например: Ivan_Ivanov</string>
+    <string name="hint_search_dept">Отдел (например: ДПС)</string>
+    <string name="hint_search_report">№ отчёта</string>
+    <string name="search_note_msk">*Дата и время указаны по Московскому времени.</string>
+    <string name="search_empty_title">Вердиктов не найдено.</string>
+    <string name="search_empty_hint">Возможно, отчёт ещё не проверен или данные введены неточно.</string>
+    <string name="online_checkers_note">*Статус обновляется при просмотре разделов</string>
+    <string name="status_approved">ОДОБРЕНО</string>
+    <string name="status_review">В РАССМОТРЕНИИ</string>
+    <string name="status_rejected">ОТКАЗАНО</string>
+
+    <string name="archive_msk_note">*Дата и время указаны по Московскому времени.</string>
+    <string name="archive_label_report">Отчёт №%1$s • #%2$s</string>
+    <string name="archive_label_checker">Проверил: %1$s</string>
+    <string name="archive_label_reason">Комментарий: %1$s</string>
+    <string name="archive_label_decree">Приказ: %1$s</string>
+    <string name="archive_nick_unknown">Не определён</string>
+    <string name="archive_btn_forum">Форум</string>
+    <string name="archive_btn_edit">Ред.</string>
+
+
+
+</resources>
