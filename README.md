@@ -87,4 +87,4 @@
 ### Вариант 2: Сборка из исходного кода (Android Studio)
 1. Склонируйте репозиторий:
    ```bash
-   git clone [https://github.com/](https://github.com/)<username>/<repo-name>.git
+   git clone https://github.com/Koltix-1/MVDcrm-mobile.git
